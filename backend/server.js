@@ -21,9 +21,9 @@ app.post('/api/auth/google', (req, res) => {
   res.json({ message: "Google auth endpoint hit" });
 });
 
-const HOST = process.env.RENDER ? '0.0.0.0' : 'localhost';
+const HOST = process.env.RENDER ? '0.0.0.0' : '127.0.0.1';
 
 app.listen(PORT, HOST, () => {
-  console.log(`\n🚀 Backend is running: http://localhost:${PORT}`);
-  console.log("🔒 Access is restricted to Localhost Only (Internal).\n");
+  console.log(`\n✅ LOCALHOST ACTIVE: http://localhost:${PORT}`);
+  console.log("🔒 Access is restricted to your machine ONLY.\n");
 });

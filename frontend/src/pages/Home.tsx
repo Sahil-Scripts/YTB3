@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { CheckCircle, LayoutDashboard, Settings, User, Plus, ChevronRight, BookOpen, PenTool, Wrench, Sparkles, Network, LogOut, ChevronLeft, Trash2 } from "lucide-react";
+import { CheckCircle, LayoutDashboard, Settings, User, Plus, ChevronRight, BookOpen, PenTool, Wrench, Sparkles, GitBranch, LogOut, ChevronLeft, Trash2 } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import TutorialModules from "@/components/dashboard/TutorialModules";
@@ -478,14 +478,14 @@ const Home = () => {
                       Build
                     </div>
                     <div className="flex flex-col space-y-0.5 pl-1">
-                      <button 
+                      <button
                         type="button"
                         onClick={(e) => e.stopPropagation()}
                         className="w-full text-left px-3 py-1.5 rounded-md text-xs font-medium text-foreground/80 hover:bg-secondary hover:text-foreground hover:shadow-sm transition-all"
                       >
                         Project Guide
                       </button>
-                      <button 
+                      <button
                         type="button"
                         onClick={(e) => e.stopPropagation()}
                         className="w-full text-left px-3 py-1.5 rounded-md text-xs font-medium text-foreground/80 hover:bg-secondary hover:text-foreground hover:shadow-sm transition-all"
@@ -519,11 +519,11 @@ const Home = () => {
                   </div>
                 </div>
 
-                {/* Graph */}
+                {/* Learning Map */}
                 <div className="space-y-1">
                   <div className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-muted-foreground/80 mb-1 px-2 pb-0.5 border-b border-border/30">
-                    <Network size={12} className="text-orange-500/70" />
-                    Graph
+                    <GitBranch size={12} className="text-orange-500/70" />
+                    Roadmap
                   </div>
                   <div className="flex flex-col space-y-0.5 pl-1">
                     <button
@@ -536,7 +536,7 @@ const Home = () => {
                       }}
                       className="w-full text-left px-3 py-1.5 rounded-md text-xs font-medium text-foreground/80 hover:bg-secondary hover:text-foreground hover:shadow-sm transition-all"
                     >
-                      {activeTab === 'projects' ? 'Project Flowchart' : 'Concept Graph'}
+                      {activeTab === 'projects' ? 'Project Flow' : 'Concept Map'}
                     </button>
                   </div>
                 </div>
